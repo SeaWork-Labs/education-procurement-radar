@@ -1,0 +1,18 @@
+version: "3.1.1"
+display_name: "保标·教育招采天眼"
+display_name_en: "Education Procurement Radar"
+short_description: "筛选教育主管部门、院校和教育服务采购"
+description: "检索教育主管部门、幼儿园、中小学、高校、职业院校及教育服务机构的采购意向、招标、中标和合同公告，按教育数字化、教学设备、工程和校园服务分类并保留原文依据。"
+examples_zh:
+  - "查全国近30天教育招标采购公告，先看首页，按智慧校园、教学设备、实验室、校园工程和后勤服务分类。"
+  - "筛选某省教育厅、中小学、高校和职业院校的采购意向与招标结果，提取预算口径、供货/施工范围、资格和截止节点。"
+  - "分析这批教育数字化采购，区分软件平台、网络安全、教学终端和运维服务，保留原文链接并标出待核验项。"
+examples_en:
+  - "Find education procurement notices nationwide from the past 30 days, starting with the first page and grouping smart-campus IT, teaching equipment, labs, facilities, and campus services."
+  - "Screen a province's education authority, schools, universities, and vocational colleges for procurement intentions and tenders, extracting budget basis, scope, eligibility, and deadlines."
+  - "Classify these education-digitization procurements into platforms, cybersecurity, teaching devices, and operations, preserving source links and verification gaps."
+default_prompt: "使用 $education-procurement-radar 检索教育采购公告，默认近30天先查首页，按教育数字化、教学设备、校园工程和运营服务分类，提取采购人、预算口径、项目阶段、来源链接及待核验项。"
+interface:
+  display_name: "保标·教育招采天眼"
+  short_description: "筛选教育主管部门、院校和教育服务采购"
+  default_prompt: "使用 $education-procurement-radar 检索教育采购公告，默认近30天先查首页，按教育数字化、教学设备、校园工程和运营服务分类，提取采购人、预算口径、项目阶段、来源链接及待核验项。"
